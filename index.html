@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nguyễn Hồng Ngọc | Portfolio Nhân viên văn phòng</title>
+  <meta name="description" content="Portfolio chuyên nghiệp của Nguyễn Hồng Ngọc - Nhân viên văn phòng (2 năm kinh nghiệm)" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Top bar -->
+  <header class="topbar" id="top">
+    <div class="container topbar__inner">
+      <a class="brand" href="#top" aria-label="Về đầu trang">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span class="brand__text">Portfolio</span>
+      </a>
+
+      <nav class="nav" aria-label="Điều hướng">
+        <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+          <span class="nav__toggleLine" aria-hidden="true"></span>
+          <span class="nav__toggleLine" aria-hidden="true"></span>
+          <span class="nav__toggleLine" aria-hidden="true"></span>
+          <span class="sr-only">Mở menu</span>
+        </button>
+
+        <div class="nav__menu" id="navMenu">
+          <a class="nav__link" href="#summary">Giới thiệu</a>
+          <a class="nav__link" href="#skills">Kỹ năng</a>
+          <a class="nav__link" href="#experience">Kinh nghiệm</a>
+          <a class="nav__link" href="#projects">Dự án</a>
+          <a class="nav__link" href="#education">Học vấn</a>
+          <a class="nav__link" href="#style">Phong cách</a>
+          <a class="nav__link" href="#appendix">Phụ lục</a>
+          <button class="btn btn--ghost" id="themeToggle" type="button" aria-pressed="false" title="Đổi giao diện">
+            <span class="btn__icon" aria-hidden="true">☾</span>
+            <span class="btn__text">Theme</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1) COVER -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="badge">Nhân viên văn phòng • 2 năm kinh nghiệm</p>
+          <h1 class="h1">Nguyễn Hồng Ngọc</h1>
+          <p class="lead">
+            Hành chính – văn phòng | Quản lý hồ sơ | Tổng hợp báo cáo | Điều phối công việc
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn" href="#experience">
+              <span class="btn__icon" aria-hidden="true">↳</span>
+              <span class="btn__text">Xem kinh nghiệm</span>
+            </a>
+            <a class="btn btn--secondary" href="#projects">
+              <span class="btn__icon" aria-hidden="true">⎘</span>
+              <span class="btn__text">Dự án tiêu biểu</span>
+            </a>
+          </div>
+
+          <div class="contactCard" aria-label="Thông tin liên hệ">
+            <div class="contactCard__row">
+              <div class="contactItem">
+                <span class="contactItem__label">Email</span>
+                <a class="contactItem__value" href="mailto:ngoc.nguyen@example.com" id="emailText">
+                  ngoc.nguyen@example.com
+                </a>
+              </div>
+              <button class="btn btn--tiny" type="button" id="copyEmailBtn" data-copy="ngoc.nguyen@example.com">
+                Copy
+              </button>
+            </div>
+
+            <div class="contactCard__row">
+              <div class="contactItem">
+                <span class="contactItem__label">SĐT</span>
+                <a class="contactItem__value" href="tel:+84000000000">(+84) 000 000 000</a>
+              </div>
+              <span class="muted">Giờ liên hệ: 9:00–18:00</span>
+            </div>
+
+            <div class="contactCard__row">
+              <div class="contactItem">
+                <span class="contactItem__label">LinkedIn</span>
+                <a class="contactItem__value" href="#" target="_blank" rel="noopener">
+                  linkedin.com/in/ten-cua-ngoc
+                </a>
+              </div>
+              <span class="muted">Có thể cập nhật sau</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <!-- Ảnh chân dung: thay src thành ảnh thật của Ngọc -->
+          <figure class="portrait" aria-label="Ảnh chân dung">
+            <img
+              src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80"
+              alt="Ảnh chân dung chuyên nghiệp"
+              loading="lazy"
+            />
+            <figcaption class="portrait__caption">
+              <!-- Ảnh nền đơn giản • Trang phục lịch sự -->
+            </figcaption>
+          </figure>
+
+          <div class="miniStats" aria-label="Tóm tắt nổi bật">
+            <div class="miniStats__item">
+              <div class="miniStats__num">2+</div>
+              <div class="miniStats__label">Năm kinh nghiệm</div>
+            </div>
+            <div class="miniStats__item">
+              <div class="miniStats__num">Excel</div>
+              <div class="miniStats__label">Báo cáo & tổng hợp</div>
+            </div>
+            <div class="miniStats__item">
+              <div class="miniStats__num">Chuẩn</div>
+              <div class="miniStats__label">Hồ sơ & quy trình</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2) SUMMARY -->
+    <section class="section" id="summary">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">Giới thiệu bản thân</h2>
+          <!-- <p class="section__sub">5–7 dòng, rõ vai trò – thế mạnh – mục tiêu.</p> -->
+        </div>
+
+        <div class="card">
+          <p class="p">
+            Tôi là <strong>Nguyễn Hồng Ngọc</strong>, nhân viên văn phòng với <strong>2 năm kinh nghiệm</strong> trong
+            quản lý hồ sơ – văn bản, hỗ trợ hành chính và phối hợp công việc giữa các bộ phận.
+            Thành thạo <strong>Excel/Word/PowerPoint</strong> và Google Workspace để tổng hợp báo cáo, theo dõi tiến độ,
+            chuẩn hóa biểu mẫu. Điểm mạnh của tôi là <strong>cẩn thận, đúng deadline</strong> và tư duy
+            <strong>tối ưu quy trình</strong>. Mục tiêu nghề nghiệp: phát triển lên vị trí
+            <strong>Hành chính – Nhân sự / Điều phối vận hành</strong>, góp phần nâng cao hiệu quả vận hành văn phòng.
+          </p>
+
+          <div class="quickTags" aria-label="Thế mạnh nổi bật">
+            <span class="tag">Quản lý hồ sơ</span>
+            <span class="tag">Soạn thảo văn bản</span>
+            <span class="tag">Báo cáo số liệu</span>
+            <span class="tag">Điều phối lịch</span>
+            <span class="tag">Chuẩn hóa biểu mẫu</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3) CORE SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">Kỹ năng chuyên môn</h2>
+          <!-- <p class="section__sub">Chia rõ kỹ năng văn phòng & kỹ năng công việc. Ưu tiên kỹ năng “gắn việc”.</p> -->
+        </div>
+
+        <div class="grid2">
+          <div class="card">
+            <h3 class="h3">Kỹ năng văn phòng</h3>
+            <ul class="list">
+              <li><strong>Microsoft Office:</strong> Word (mẫu văn bản), Excel (hàm, pivot cơ bản), PowerPoint (slide báo cáo)</li>
+              <li><strong>Google Workspace:</strong> Docs/Sheets/Drive (chia sẻ – phân quyền – đồng bộ)</li>
+              <li><strong>Email & lịch:</strong> soạn email chuyên nghiệp, quản lý lịch họp, nhắc việc, lưu trữ thư mục</li>
+              <li><strong>Quản lý hồ sơ:</strong> đặt tên file, version, checklist, bàn giao rõ ràng</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3 class="h3">Kỹ năng công việc</h3>
+            <ul class="list">
+              <li><strong>Quản lý giấy tờ – hợp đồng:</strong> tiếp nhận, kiểm tra, lưu trữ, theo dõi hạn</li>
+              <li><strong>Soạn thảo văn bản hành chính:</strong> thông báo, quyết định, công văn nội bộ</li>
+              <li><strong>Báo cáo – tổng hợp số liệu:</strong> theo dõi chi phí/đề xuất mua sắm, báo cáo định kỳ</li>
+              <li><strong>Làm việc với đối tác/khách hàng:</strong> tiếp nhận yêu cầu, hẹn lịch, theo dõi phản hồi</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card note">
+          <div class="note__icon" aria-hidden="true">💡</div>
+          <div>
+            <p class="p">
+              Nếu bạn có số liệu (VD: số hợp đồng xử lý, số báo cáo/tháng, % giảm sai sót) hãy thay vào các mục bên dưới.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4) EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">Kinh nghiệm làm việc</h2>
+          <!-- <p class="section__sub">Phần quan trọng nhất: việc đã làm + kết quả (có số liệu càng tốt).</p> -->
+        </div>
+
+        <div class="timeline">
+          <!-- Job 1 -->
+          <article class="timelineItem card">
+            <div class="timelineItem__meta">
+              <span class="pill">06/2024 – Hiện tại</span>
+              <span class="pill pill--soft">Nhân viên Hành chính – Văn phòng</span>
+            </div>
+            <h3 class="h3">Công ty ABC (Thay tên công ty)</h3>
+            <ul class="list">
+              <li>Soạn thảo & quản lý hồ sơ hành chính: quy trình, biểu mẫu, công văn nội bộ.</li>
+              <li>Theo dõi hợp đồng/giấy tờ: kiểm tra thông tin, lưu trữ theo chuẩn, nhắc hạn gia hạn.</li>
+              <li>Tổng hợp báo cáo chi phí định kỳ bằng Excel, đối chiếu dữ liệu và cập nhật theo tháng.</li>
+              <li>Hỗ trợ điều phối lịch họp, đặt phòng, chuẩn bị tài liệu và biên bản cuộc họp.</li>
+            </ul>
+
+            <div class="resultBox">
+              <div class="resultBox__title">Kết quả nổi bật</div>
+              <ul class="list list--compact">
+                <li>Quản lý & lưu trữ <strong>300+</strong> bộ hồ sơ/biểu mẫu (có thể thay số).</li>
+                <li>Giảm <strong>~10%</strong> sai sót khi tổng hợp báo cáo nhờ checklist đối chiếu (có thể thay số).</li>
+                <li>Hỗ trợ tổ chức <strong>3–5</strong> hoạt động nội bộ/quý (có thể thay số).</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Job 2 -->
+          <article class="timelineItem card">
+            <div class="timelineItem__meta">
+              <span class="pill">05/2023 – 05/2024</span>
+              <span class="pill pill--soft">Nhân viên Văn phòng</span>
+            </div>
+            <h3 class="h3">Công ty XYZ (Thay tên công ty)</h3>
+            <ul class="list">
+              <li>Tiếp nhận – xử lý văn bản đến/đi, sắp xếp hồ sơ theo danh mục.</li>
+              <li>Hỗ trợ mua sắm văn phòng phẩm, theo dõi tồn kho và đề xuất bổ sung.</li>
+              <li>Hỗ trợ nhân sự: cập nhật danh sách nhân viên, biểu mẫu onboarding (nếu có).</li>
+              <li>Phối hợp các bộ phận để nhắc deadline và tổng hợp tình trạng công việc.</li>
+            </ul>
+
+            <div class="resultBox">
+              <div class="resultBox__title">Kết quả nổi bật</div>
+              <ul class="list list--compact">
+                <li>Chuẩn hóa cách đặt tên & phân thư mục, giúp tìm tài liệu nhanh hơn.</li>
+                <li>Tạo biểu mẫu theo dõi tồn kho giúp hạn chế thiếu văn phòng phẩm đột xuất.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5) PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">Dự án / Công việc tiêu biểu</h2>
+          <!-- <p class="section__sub">Chọn 2–4 mục “đáng khoe”: tối ưu quy trình, file Excel, hệ thống lưu trữ…</p> -->
+        </div>
+
+        <div class="grid3">
+          <article class="card project">
+            <div class="project__top">
+              <h3 class="h3">Chuẩn hóa hệ thống lưu trữ hồ sơ</h3>
+              <span class="pill">Quy trình</span>
+            </div>
+            <p class="p muted">
+              Thiết kế cấu trúc thư mục, quy tắc đặt tên file, phân quyền Drive theo phòng ban.
+            </p>
+            <ul class="list list--compact">
+              <li>Checklist bàn giao hồ sơ</li>
+              <li>Quy tắc version & lịch lưu trữ</li>
+            </ul>
+          </article>
+
+          <article class="card project">
+            <div class="project__top">
+              <h3 class="h3">File Excel theo dõi chi phí & đề xuất mua sắm</h3>
+              <span class="pill">Excel</span>
+            </div>
+            <p class="p muted">
+              Tổng hợp chi phí theo tháng, hạng mục, người phụ trách; lọc dữ liệu và đối chiếu nhanh.
+            </p>
+            <ul class="list list--compact">
+              <li>Data validation + dropdown</li>
+              <li>Pivot/summary cơ bản</li>
+            </ul>
+          </article>
+
+          <article class="card project">
+            <div class="project__top">
+              <h3 class="h3">Bộ mẫu văn bản hành chính</h3>
+              <span class="pill">Word</span>
+            </div>
+            <p class="p muted">
+              Xây dựng template chuẩn: thông báo, biên bản, đề xuất… đồng bộ format toàn công ty.
+            </p>
+            <ul class="list list--compact">
+              <li>Header/footer chuẩn</li>
+              <li>Style & numbering thống nhất</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="card note">
+          <div class="note__icon" aria-hidden="true">🖼️</div>
+          <div>
+            <p class="p">
+              Bạn có thể chèn ảnh screenshot (ẩn dữ liệu nhạy cảm) vào đây bằng cách thêm thẻ <code>&lt;img&gt;</code> trong từng project.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6) EDUCATION -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">Trình độ học vấn & chứng chỉ</h2>
+          <!-- <p class="section__sub">Gọn thôi, ưu tiên cái liên quan trực tiếp công việc văn phòng.</p> -->
+        </div>
+
+        <div class="grid2">
+          <div class="card">
+            <h3 class="h3">Học vấn</h3>
+            <div class="kv">
+              <div class="kv__row">
+                <div class="kv__k">Trường</div>
+                <div class="kv__v">ĐH/CĐ (Thay tên trường)</div>
+              </div>
+              <div class="kv__row">
+                <div class="kv__k">Chuyên ngành</div>
+                <div class="kv__v">Quản trị văn phòng / Hành chính / (Thay)</div>
+              </div>
+              <div class="kv__row">
+                <div class="kv__k">Thời gian</div>
+                <div class="kv__v">20xx – 20xx</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 class="h3">Chứng chỉ</h3>
+            <ul class="list">
+              <li>Chứng chỉ Tin học văn phòng (MOS/IC3 nếu có)</li>
+              <li>Tiếng Anh (TOEIC/IELTS nếu có)</li>
+              <li>Nghiệp vụ hành chính – nhân sự (nếu có)</li>
+            </ul>
+            <p class="p muted">Nếu chưa có, có thể để trống hoặc ghi “Đang học”.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7) WORKING STYLE -->
+    <section class="section" id="style">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">Tính cách & phong cách làm việc</h2>
+          <!-- <p class="section__sub">Ngắn – đúng “vibe” văn phòng: cẩn thận, deadline, quy trình.</p> -->
+        </div>
+
+        <div class="grid3">
+          <div class="card">
+            <h3 class="h3">Cẩn thận</h3>
+            <p class="p muted">Ưu tiên checklist, đối chiếu thông tin trước khi lưu hồ sơ/báo cáo.</p>
+          </div>
+          <div class="card">
+            <h3 class="h3">Đúng deadline</h3>
+            <p class="p muted">Theo dõi tiến độ theo tuần, nhắc việc rõ ràng, hạn chế trễ hẹn.</p>
+          </div>
+          <div class="card">
+            <h3 class="h3">Thích quy trình</h3>
+            <p class="p muted">Chuẩn hóa biểu mẫu, giảm lặp việc, tăng khả năng bàn giao.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8) APPENDIX -->
+    <section class="section" id="appendix">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">Phụ lục (Optional)</h2>
+          <!-- <p class="section__sub">Mẫu báo cáo, mẫu biểu, quy trình, thư giới thiệu… (nếu có).</p> -->
+        </div>
+
+        <div class="card">
+          <div class="appendix">
+            <div class="appendix__item">
+              <div class="appendix__title">Mẫu báo cáo chi phí (PDF/Drive)</div>
+              <a class="appendix__link" href="#" target="_blank" rel="noopener">Thêm link</a>
+            </div>
+            <div class="appendix__item">
+              <div class="appendix__title">Bộ biểu mẫu hành chính (ZIP/Drive)</div>
+              <a class="appendix__link" href="#" target="_blank" rel="noopener">Thêm link</a>
+            </div>
+            <div class="appendix__item">
+              <div class="appendix__title">Quy trình lưu trữ hồ sơ (Doc)</div>
+              <a class="appendix__link" href="#" target="_blank" rel="noopener">Thêm link</a>
+            </div>
+            <div class="appendix__item">
+              <div class="appendix__title">Thư giới thiệu (nếu có)</div>
+              <a class="appendix__link" href="#" target="_blank" rel="noopener">Thêm link</a>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="footerCta">
+            <div>
+              <div class="footerCta__title">Bạn muốn liên hệ nhanh?</div>
+              <div class="muted">Nhấn copy email hoặc tải CV (nếu bạn thêm link).</div>
+            </div>
+            <button class="btn" type="button" id="scrollTopBtn">
+              <span class="btn__icon" aria-hidden="true">↑</span>
+              <span class="btn__text">Về đầu trang</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+      <span id="toastText">Đã copy</span>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="muted">© <span id="year"></span> Nguyễn Hồng Ngọc. All rights reserved.</p>
+      <!-- <p class="muted">Thiết kế gọn – chuyên nghiệp – dễ đọc.</p> -->
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
